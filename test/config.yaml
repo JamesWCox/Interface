@@ -1,0 +1,29 @@
+
+submodules:
+  GitHub:
+    JamesWCox: [
+      Finance, 
+      Trick lib/trick
+    ]
+#    lballabio: [
+#      QuantLib 
+#    ]
+  
+private:
+  GitHub:
+    JamesWCox: [
+      Finance_personal
+    ]
+
+install:
+  GitHub:
+    JamesWCox: [
+      jeod,
+      trick
+    ]
+
+local:
+  "path/to/local/repo": [
+    repo_name
+  ]
+  
